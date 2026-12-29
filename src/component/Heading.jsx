@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:8080/api/contacts";
+const API_URL = "https://recordly-backend.onrender.com/api/contacts";
 
 function Heading() {
   const [name, setName] = useState("");
