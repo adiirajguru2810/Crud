@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Aditya/OneDrive/Desktop/first/fp",
+  "configFile": null,
+  "mode": "development",
+  "pid": 26092,
+  "startTime": "win32:639336023656547862",
+  "urls": {
+    "local": [
+      "http://localhost:5174/"
+    ],
+    "network": []
+  }
+}
